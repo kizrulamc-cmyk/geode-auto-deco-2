@@ -1,0 +1,9 @@
+{
+	"geode": "4.0.0",
+	"gd": { "win": "2.2074" },
+	"id": "rshift.automenu",
+	"name": "RShift Auto Build Menu",
+	"version": "v1.0.0",
+	"developer": "RShift",
+	"description": "Right Shift opens a menu. In the level editor it opens Auto Build."
+}
